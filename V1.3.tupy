@@ -1,0 +1,43 @@
+# Declaração de variavel
+real numero
+real soma <- 0.0
+
+# Dados do código
+escrever("="*55)
+escrever("Seja Bem vindo ao seu calculador de números inteiros!")
+escrever("="*55)
+
+# Primeira leitura do número
+escrever("Digite um número ou coloque 0 para parar")
+ler(numero)
+
+# Laço principal: executa enquanto o número for diferente de 0
+enquanto numero != 0.0:
+    
+    # Valida se é decimal OU negativo a cada nova entrada
+    enquanto (numero mod 1 != 0.0) ou (numero < 0.0):
+        escrever("Número inválido! Digite um número inteiro positivo (ou 0 para sair):")
+        ler(numero)
+    
+    # Se após corrigir o usuário digitou 0, interrompe antes de somar e pedir outro
+    se numero == 0.0:
+        parar
+
+    # Soma apenas números válidos
+    soma <- soma + numero
+    
+    escrever("Digite outro número ou 0 para parar:")
+    ler(numero)
+
+# Exibição do resultado (só mostra se algo foi somado ou se o laço encerrou)
+escrever("")
+escrever("A soma dos números informados é:", soma)
+escrever("")
+
+# Dados do código
+escrever("="*55)
+escrever("Programa finalizado, obrigado!")
+escrever("="*55)
+
+
+    
